@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador Gasolineras (Proyecto)</title>
+    <script src="script.js" defer></script>
+    <link rel='stylesheet' type='text/css' media='screen' href='styles.css'>
+</head>
+<body>
+
+    <h1>⛽ Gasolineras España</h1>
+
+    <div class="filtros">
+        <label>1. Elige Provincia:</label>
+        <select id="select-provincia">
+            <option value="">Cargando provincias...</option>
+        </select>
+
+        <label>2. Elige Municipio:</label>
+        <select id="select-municipio" disabled>
+            <option value="">Primero elige provincia</option>
+        </select>
+
+        <label>3. Tipo de Combustible:</label>
+        <select id="select-combustible">
+            <option value="Precio Gasolina 95 E5">Gasolina 95 E5</option>
+            <option value="Precio Gasolina 98 E5">Gasolina 98 E5</option>
+            <option value="Precio Gasoleo A">Diésel (Gasoleo A)</option>
+            <option value="Precio Gasoleo Premium">Diésel Premium</option>
+        </select>
+
+        <label style="margin-top: 10px;">
+            <input type="checkbox" id="check-abiertas"> Solo gasolineras abiertas ahora
+        </label>
+
+        <button onclick="buscarGasolineras()">BUSCAR GASOLINERAS</button>
+    </div>
+
+    <div id="resultados">
+        <p style="text-align: center; color: grey;">Selecciona los filtros y dale a buscar.</p>
+    </div>
+
+</body>
+</html> 
